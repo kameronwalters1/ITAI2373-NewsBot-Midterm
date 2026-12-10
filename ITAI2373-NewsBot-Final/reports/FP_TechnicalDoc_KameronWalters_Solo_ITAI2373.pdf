@@ -1,0 +1,210 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R /PageMode /UseNone >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 1043 >>
+stream
+q 0.08 0.18 0.28 rg 0 0 612 792 re f Q
+q 0.08 0.44 0.5 rg 0 0 14 792 re f Q
+BT /F2 10 Tf 0.700 0.860 0.870 rg 1 0 0 1 54.0 716.0 Tm (ITAI 2373  /  FINAL PROJECT) Tj ET
+BT /F2 11 Tf 0.710 0.870 0.880 rg 1 0 0 1 54.0 655.0 Tm (NEWSBOT INTELLIGENCE SYSTEM 2.0) Tj ET
+BT /F2 27 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 600.0 Tm (Technical Documentation) Tj ET
+BT /F1 13 Tf 0.860 0.920 0.940 rg 1 0 0 1 54.0 505.0 Tm (Architecture, implementation, setup, API, and responsible-use notes) Tj ET
+BT /F1 13 Tf 0.860 0.920 0.940 rg 1 0 0 1 54.0 485.0 Tm (for the NewsBot final project.) Tj ET
+q 0.08 0.44 0.5 rg 54 420 90 3 re f Q
+BT /F1 11 Tf 0.880 0.930 0.940 rg 1 0 0 1 54.0 390.0 Tm (Submission: FP_TechnicalDoc_KameronWalters_Solo_ITAI2373.pdf) Tj ET
+BT /F2 10 Tf 0.700 0.860 0.870 rg 1 0 0 1 54.0 70.0 Tm (KAMERON WALTERS  |  SOLO PROJECT) Tj ET
+q 0.84 0.87 0.89 RG 0.6 w 52 43 m 560 43 l S Q
+BT /F1 8 Tf 0.39 0.44 0.48 rg 52 28 Td (Kameron Walters  |  ITAI 2373  |  Technical Documentation) Tj ET
+BT /F1 8 Tf 0.39 0.44 0.48 rg 520 28 Td (1 / 4) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 6644 >>
+stream
+q 0.08 0.44 0.5 rg 52 716 3 21 re f Q
+BT /F2 15 Tf 0.080 0.180 0.280 rg 1 0 0 1 64.0 721.0 Tm (Project scope) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 696.0 Tm (NewsBot Intelligence System 2.0 extends the individual midterm repository, which analyzed BBC News) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 681.5 Tm (articles with TF-IDF classification, model comparisons, VADER sentiment, and spaCy linguistic) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 667.0 Tm (features. The final reorganizes the workflow into modules and adds topic modeling, extractive) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 652.5 Tm (summarization, TF-IDF similarity search, language detection, cross-language reporting, query) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 638.1 Tm (handling, exports, and a Streamlit interface.) Tj ET
+q 0.92 0.96 0.97 rg 52 536.6 508 90.0 re f Q
+BT /F2 10 Tf 0.080 0.440 0.500 rg 1 0 0 1 64.0 609.6 Tm (Data and benchmark note) Tj ET
+BT /F1 9.5 Tf 0.310 0.360 0.400 rg 1 0 0 1 64.0 594.6 Tm (The final workspace includes only synthetic illustrative records for a self-contained interface) Tj ET
+BT /F1 9.5 Tf 0.310 0.360 0.400 rg 1 0 0 1 64.0 581.1 Tm (demo. The BBC training file and serialized midterm model are not present. Midterm README results) Tj ET
+BT /F1 9.5 Tf 0.310 0.360 0.400 rg 1 0 0 1 64.0 567.6 Tm (\(1,440 unique labeled rows; reported Linear SVM 96.9% held-out accuracy and 96.7% macro F1\) are) Tj ET
+BT /F1 9.5 Tf 0.310 0.360 0.400 rg 1 0 0 1 64.0 554.1 Tm (quoted as prior-work results and were not reproduced by this final build.) Tj ET
+q 0.08 0.44 0.5 rg 52 509.5799999999998 3 21 re f Q
+BT /F2 15 Tf 0.080 0.180 0.280 rg 1 0 0 1 64.0 514.6 Tm (Architecture) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 489.6 Tm (Input CSV -> validation and text cleaning -> independent NLP modules -> query and visualization) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 475.1 Tm (utilities -> Streamlit dashboard, CSV/JSON exports, and notebooks. Configuration and data paths) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 460.6 Tm (live in config/settings.py. The default build makes no external requests and needs no API key.) Tj ET
+q 0.08 0.18 0.28 rg 52 415.1279999999999 508 27 re f Q
+BT /F2 8.8 Tf 1.000 1.000 1.000 rg 1 0 0 1 59.0 425.1 Tm (Layer) Tj ET
+BT /F2 8.8 Tf 1.000 1.000 1.000 rg 1 0 0 1 153.0 425.1 Tm (Responsibility) Tj ET
+BT /F2 8.8 Tf 1.000 1.000 1.000 rg 1 0 0 1 328.0 425.1 Tm (Implementation) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 59.0 402.1 Tm (Data processing) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 153.0 402.1 Tm (Schema checks and normalization) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 328.0 402.1 Tm (pandas; required fields; URL/noise cleanup) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 59.0 380.2 Tm (Classification) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 153.0 380.2 Tm (Category label and confidence) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 328.0 380.2 Tm (TF-IDF word/bigram vectors + logistic regression) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 328.0 368.2 Tm (in demo; optional midterm adapter for serialized) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 328.0 356.2 Tm (pipeline) Tj ET
+q 0.92 0.96 0.97 rg 52 325.7279999999999 508 21.880000000000003 re f Q
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 59.0 334.6 Tm (Analysis) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 153.0 334.6 Tm (Tone, topics, entities) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 328.0 334.6 Tm (VADER; LDA/NMF; transparent regex hints) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 59.0 312.7 Tm (Language) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 153.0 312.7 Tm (Detection and cross-language counts) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 328.0 312.7 Tm (Optional langdetect; translation boundary safely) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 328.0 300.7 Tm (returns not-configured) Tj ET
+q 0.92 0.96 0.97 rg 52 270.0879999999999 508 21.880000000000003 re f Q
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 59.0 279.0 Tm (Conversation) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 153.0 279.0 Tm (Question intent and answer) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 328.0 279.0 Tm (Rule-based intents grounded in loaded table) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 59.0 257.1 Tm (Delivery) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 153.0 257.1 Tm (Interface, charts, exports) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 328.0 257.1 Tm (Streamlit; Plotly; CSV/JSON helpers) Tj ET
+q 0.82 0.86 0.88 RG 0.6 w 52 248.2079999999999 m 560 248.2079999999999 l S Q
+q 0.08 0.44 0.5 rg 52 220.2079999999999 3 21 re f Q
+BT /F2 15 Tf 0.080 0.180 0.280 rg 1 0 0 1 64.0 225.2 Tm (Installation and startup) Tj ET
+BT /F2 10 Tf 0.080 0.440 0.500 rg 1 0 0 1 57.0 200.2 Tm (-) Tj ET
+BT /F1 10 Tf 0.310 0.360 0.400 rg 1 0 0 1 72.0 200.2 Tm (Use Python 3.10 or later and create a virtual environment.) Tj ET
+BT /F2 10 Tf 0.080 0.440 0.500 rg 1 0 0 1 57.0 183.2 Tm (-) Tj ET
+BT /F1 10 Tf 0.310 0.360 0.400 rg 1 0 0 1 72.0 183.2 Tm (Install pinned packages with: pip install -r requirements.txt) Tj ET
+BT /F2 10 Tf 0.080 0.440 0.500 rg 1 0 0 1 57.0 166.2 Tm (-) Tj ET
+BT /F1 10 Tf 0.310 0.360 0.400 rg 1 0 0 1 72.0 166.2 Tm (Start the dashboard from the project root: streamlit run app.py) Tj ET
+BT /F2 10 Tf 0.080 0.440 0.500 rg 1 0 0 1 57.0 149.2 Tm (-) Tj ET
+BT /F1 10 Tf 0.310 0.360 0.400 rg 1 0 0 1 72.0 149.2 Tm (Open the local URL printed by Streamlit; no credentials are required.) Tj ET
+BT /F2 10 Tf 0.080 0.440 0.500 rg 1 0 0 1 57.0 132.2 Tm (-) Tj ET
+BT /F1 10 Tf 0.310 0.360 0.400 rg 1 0 0 1 72.0 132.2 Tm (For a custom CSV, provide title, text, category, language, published_at, and source columns.) Tj ET
+q 0.08 0.44 0.5 rg 52 101.20799999999991 3 21 re f Q
+BT /F2 15 Tf 0.080 0.180 0.280 rg 1 0 0 1 64.0 106.2 Tm (Configuration and security) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 81.2 Tm (config/settings.py centralizes repository paths and environment-driven topic count. .env.example) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 66.7 Tm (and api_keys_template.txt are reference templates only. Never commit real keys. Translation is) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 52.2 Tm (intentionally disabled until a provider is selected, implemented, and reviewed. The current) Tj ET
+q 0.84 0.87 0.89 RG 0.6 w 52 43 m 560 43 l S Q
+BT /F1 8 Tf 0.39 0.44 0.48 rg 52 28 Td (Kameron Walters  |  ITAI 2373  |  Technical Documentation) Tj ET
+BT /F1 8 Tf 0.39 0.44 0.48 rg 520 28 Td (2 / 4) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 6367 >>
+stream
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 730.0 Tm (application runs locally and does not authenticate users or handle confidential data.) Tj ET
+q 0.08 0.44 0.5 rg 52 697.516 3 21 re f Q
+BT /F2 15 Tf 0.080 0.180 0.280 rg 1 0 0 1 64.0 702.5 Tm (Data validation and preprocessing) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 677.5 Tm (validate_articles reports missing schema fields, an empty dataset, null article text or titles,) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 663.0 Tm (and possible duplicate title/source pairs. clean_text removes URLs and control/noise characters) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 648.5 Tm (and normalizes whitespace. The checks are quality indicators, not full schema enforcement; the app) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 634.1 Tm (should be extended with date validation, language-specific normalization, and strict input size) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 619.6 Tm (limits before deployment.) Tj ET
+q 0.08 0.44 0.5 rg 52 587.0959999999998 3 21 re f Q
+BT /F2 15 Tf 0.080 0.180 0.280 rg 1 0 0 1 64.0 592.1 Tm (Model methods) Tj ET
+BT /F2 10 Tf 0.080 0.440 0.500 rg 1 0 0 1 57.0 567.1 Tm (-) Tj ET
+BT /F1 10 Tf 0.310 0.360 0.400 rg 1 0 0 1 72.0 567.1 Tm (Classification: scikit-learn pipeline with TF-IDF word and bigram features and logistic) Tj ET
+BT /F1 10 Tf 0.310 0.360 0.400 rg 1 0 0 1 72.0 553.1 Tm (regression; fit on labeled examples before predicting. The standalone model is a demo) Tj ET
+BT /F1 10 Tf 0.310 0.360 0.400 rg 1 0 0 1 72.0 539.1 Tm (implementation and has not been evaluated on the included synthetic fixture.) Tj ET
+BT /F2 10 Tf 0.080 0.440 0.500 rg 1 0 0 1 57.0 522.1 Tm (-) Tj ET
+BT /F1 10 Tf 0.310 0.360 0.400 rg 1 0 0 1 72.0 522.1 Tm (Midterm bridge: MidtermClassifierAdapter loads a compatible joblib scikit-learn pipeline.) Tj ET
+BT /F1 10 Tf 0.310 0.360 0.400 rg 1 0 0 1 72.0 508.1 Tm (Probability-capable models return probabilities; LinearSVC returns raw decision scores,) Tj ET
+BT /F1 10 Tf 0.310 0.360 0.400 rg 1 0 0 1 72.0 494.1 Tm (explicitly labeled as non-probabilities.) Tj ET
+BT /F2 10 Tf 0.080 0.440 0.500 rg 1 0 0 1 57.0 477.1 Tm (-) Tj ET
+BT /F1 10 Tf 0.310 0.360 0.400 rg 1 0 0 1 72.0 477.1 Tm (Topic modeling: LDA uses count vectors; NMF uses TF-IDF. Document-topic weights assign each) Tj ET
+BT /F1 10 Tf 0.310 0.360 0.400 rg 1 0 0 1 72.0 463.1 Tm (article to its highest-scoring topic. Topic labels require analyst interpretation.) Tj ET
+BT /F2 10 Tf 0.080 0.440 0.500 rg 1 0 0 1 57.0 446.1 Tm (-) Tj ET
+BT /F1 10 Tf 0.310 0.360 0.400 rg 1 0 0 1 72.0 446.1 Tm (Sentiment: VADER compound score is mapped to positive \(>= 0.05\), negative \(<= -0.05\), or) Tj ET
+BT /F1 10 Tf 0.310 0.360 0.400 rg 1 0 0 1 72.0 432.1 Tm (neutral. It measures lexical tone, not truth or bias.) Tj ET
+BT /F2 10 Tf 0.080 0.440 0.500 rg 1 0 0 1 57.0 415.1 Tm (-) Tj ET
+BT /F1 10 Tf 0.310 0.360 0.400 rg 1 0 0 1 72.0 415.1 Tm (Entity extraction: regular expressions identify a limited set of capitalized) Tj ET
+BT /F1 10 Tf 0.310 0.360 0.400 rg 1 0 0 1 72.0 401.1 Tm (name/location/organization patterns. It is not trained NER and will miss or mislabel entities.) Tj ET
+BT /F2 10 Tf 0.080 0.440 0.500 rg 1 0 0 1 57.0 384.1 Tm (-) Tj ET
+BT /F1 10 Tf 0.310 0.360 0.400 rg 1 0 0 1 72.0 384.1 Tm (Summarization and search: extractive sentence selection and TF-IDF cosine similarity are) Tj ET
+BT /F1 10 Tf 0.310 0.360 0.400 rg 1 0 0 1 72.0 370.1 Tm (explainable local baselines; neither uses a generative language model or transformer) Tj ET
+BT /F1 10 Tf 0.310 0.360 0.400 rg 1 0 0 1 72.0 356.1 Tm (embeddings.) Tj ET
+q 0.08 0.44 0.5 rg 52 325.0959999999998 3 21 re f Q
+BT /F2 15 Tf 0.080 0.180 0.280 rg 1 0 0 1 64.0 330.1 Tm (API reference) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 305.1 Tm (See docs/api_reference.md for the complete module index. Key calls are TopicModeler\(n_topics,) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 290.6 Tm (method\).fit_transform\(documents\), NewsClassifier\(\).fit\(texts, labels\).predict\(text\),) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 276.1 Tm (SentimentAnalyzer\(\).analyze\(text\), summarize\(text\), detect_language\(text\),) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 261.6 Tm (QueryProcessor\(frame\).process\(query\), and export_csv/export_json\(frame, path\).) Tj ET
+q 0.08 0.44 0.5 rg 52 229.15999999999983 3 21 re f Q
+BT /F2 15 Tf 0.080 0.180 0.280 rg 1 0 0 1 64.0 234.2 Tm (Evaluation and operational limits) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 209.2 Tm (To evaluate a final model, use rights-cleared labeled data, a stratified train/test split, and) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 194.7 Tm (report accuracy, macro F1, per-class precision and recall, class balance, and confusion matrix.) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 180.2 Tm (Compare against a majority baseline and check calibration when confidence is used. Topic quality) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 165.7 Tm (needs stability and coherence review; language and sentiment require manual stratified review.) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 151.2 Tm (Current synthetic data is not an evaluation dataset.) Tj ET
+q 0.08 0.44 0.5 rg 52 118.73999999999978 3 21 re f Q
+BT /F2 15 Tf 0.080 0.180 0.280 rg 1 0 0 1 64.0 123.7 Tm (Research references) Tj ET
+BT /F2 10 Tf 0.080 0.440 0.500 rg 1 0 0 1 57.0 98.7 Tm (-) Tj ET
+BT /F1 10 Tf 0.310 0.360 0.400 rg 1 0 0 1 72.0 98.7 Tm (Blei, Ng, and Jordan \(2003\). Latent Dirichlet Allocation. Journal of Machine Learning Research,) Tj ET
+BT /F1 10 Tf 0.310 0.360 0.400 rg 1 0 0 1 72.0 84.7 Tm (3, 993-1022. https://jmlr.org/papers/v3/blei03a.html) Tj ET
+BT /F2 10 Tf 0.080 0.440 0.500 rg 1 0 0 1 57.0 67.7 Tm (-) Tj ET
+BT /F1 10 Tf 0.310 0.360 0.400 rg 1 0 0 1 72.0 67.7 Tm (Hutto and Gilbert \(2014\). VADER: A Parsimonious Rule-based Model for Sentiment Analysis of) Tj ET
+BT /F1 10 Tf 0.310 0.360 0.400 rg 1 0 0 1 72.0 53.7 Tm (Social Media Text. https://doi.org/10.1609/icwsm.v8i1.14550) Tj ET
+q 0.84 0.87 0.89 RG 0.6 w 52 43 m 560 43 l S Q
+BT /F1 8 Tf 0.39 0.44 0.48 rg 52 28 Td (Kameron Walters  |  ITAI 2373  |  Technical Documentation) Tj ET
+BT /F1 8 Tf 0.39 0.44 0.48 rg 520 28 Td (3 / 4) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 538 >>
+stream
+BT /F2 10 Tf 0.080 0.440 0.500 rg 1 0 0 1 57.0 730.0 Tm (-) Tj ET
+BT /F1 10 Tf 0.310 0.360 0.400 rg 1 0 0 1 72.0 730.0 Tm (scikit-learn User Guide: text feature extraction, linear models, and matrix decomposition.) Tj ET
+BT /F1 10 Tf 0.310 0.360 0.400 rg 1 0 0 1 72.0 716.0 Tm (https://scikit-learn.org/stable/user_guide.html) Tj ET
+q 0.84 0.87 0.89 RG 0.6 w 52 43 m 560 43 l S Q
+BT /F1 8 Tf 0.39 0.44 0.48 rg 52 28 Td (Kameron Walters  |  ITAI 2373  |  Technical Documentation) Tj ET
+BT /F1 8 Tf 0.39 0.44 0.48 rg 520 28 Td (4 / 4) Tj ET
+endstream
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000160 00000 n 
+0000000257 00000 n 
+0000000359 00000 n 
+0000000464 00000 n 
+0000000610 00000 n 
+0000001705 00000 n 
+0000001851 00000 n 
+0000008547 00000 n 
+0000008695 00000 n 
+0000015115 00000 n 
+0000015263 00000 n 
+trailer
+<< /Size 14 /Root 1 0 R /Info << /Title (Technical Documentation) /Author (Kameron Walters) >> >>
+startxref
+15853
+%%EOF

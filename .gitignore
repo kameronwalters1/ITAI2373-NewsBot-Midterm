@@ -1,4 +1,9 @@
 __pycache__/
-.ipynb_checkpoints/
+*.py[cod]
+.env
+.venv/
+data/processed/*
+data/models/*
+data/results/*
+.streamlit/secrets.toml
 .DS_Store
-*.pyc

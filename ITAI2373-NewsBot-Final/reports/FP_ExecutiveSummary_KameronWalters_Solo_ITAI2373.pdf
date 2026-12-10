@@ -1,0 +1,184 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R /PageMode /UseNone >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 1058 >>
+stream
+q 0.08 0.18 0.28 rg 0 0 612 792 re f Q
+q 0.08 0.44 0.5 rg 0 0 14 792 re f Q
+BT /F2 10 Tf 0.700 0.860 0.870 rg 1 0 0 1 54.0 716.0 Tm (ITAI 2373  /  FINAL PROJECT) Tj ET
+BT /F2 11 Tf 0.710 0.870 0.880 rg 1 0 0 1 54.0 655.0 Tm (NEWSBOT INTELLIGENCE SYSTEM 2.0) Tj ET
+BT /F2 27 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 600.0 Tm (Executive Summary) Tj ET
+BT /F1 13 Tf 0.860 0.920 0.940 rg 1 0 0 1 54.0 505.0 Tm (A practical newsroom screening prototype that turns article) Tj ET
+BT /F1 13 Tf 0.860 0.920 0.940 rg 1 0 0 1 54.0 485.0 Tm (collections into searchable, explainable NLP signals.) Tj ET
+q 0.08 0.44 0.5 rg 54 420 90 3 re f Q
+BT /F1 11 Tf 0.880 0.930 0.940 rg 1 0 0 1 54.0 390.0 Tm (Prepared for: ITAI 2373 | Individual submission | Kameron Walters) Tj ET
+BT /F2 10 Tf 0.700 0.860 0.870 rg 1 0 0 1 54.0 70.0 Tm (KAMERON WALTERS  |  SOLO PROJECT) Tj ET
+q 0.84 0.87 0.89 RG 0.6 w 52 43 m 560 43 l S Q
+BT /F1 8 Tf 0.39 0.44 0.48 rg 52 28 Td (Kameron Walters  |  ITAI 2373  |  Executive Summary Report) Tj ET
+BT /F1 8 Tf 0.39 0.44 0.48 rg 520 28 Td (1 / 3) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 6209 >>
+stream
+q 0.08 0.44 0.5 rg 52 716 3 21 re f Q
+BT /F2 15 Tf 0.080 0.180 0.280 rg 1 0 0 1 64.0 721.0 Tm (Project overview) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 696.0 Tm (NewsBot Intelligence System 2.0 builds on the midterm NewsBot, which classified BBC News articles) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 681.5 Tm (and surfaced sentiment and linguistic patterns. The final packages those capabilities into a) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 667.0 Tm (modular system and adds unsupervised topic discovery, article summaries, similarity search,) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 652.5 Tm (multilingual workflow hooks, structured questions, and an interactive dashboard.) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 634.1 Tm (The use case is an editorial or research team that needs to sort a large article collection,) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 619.6 Tm (notice repeated themes, and quickly decide what deserves closer reading. NewsBot is a triage aid;) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 605.1 Tm (a person remains responsible for judging context, accuracy, and importance.) Tj ET
+q 0.08 0.44 0.5 rg 52 572.6119999999997 3 21 re f Q
+BT /F2 15 Tf 0.080 0.180 0.280 rg 1 0 0 1 64.0 577.6 Tm (Value proposition) Tj ET
+BT /F2 10 Tf 0.080 0.440 0.500 rg 1 0 0 1 57.0 552.6 Tm (-) Tj ET
+BT /F1 10 Tf 0.310 0.360 0.400 rg 1 0 0 1 72.0 552.6 Tm (Faster first-pass review: category, sentiment, key terms, and an extractive summary appear) Tj ET
+BT /F1 10 Tf 0.310 0.360 0.400 rg 1 0 0 1 72.0 538.6 Tm (together.) Tj ET
+BT /F2 10 Tf 0.080 0.440 0.500 rg 1 0 0 1 57.0 521.6 Tm (-) Tj ET
+BT /F1 10 Tf 0.310 0.360 0.400 rg 1 0 0 1 72.0 521.6 Tm (Better collection navigation: LDA/NMF topics and TF-IDF similarity help group related text for) Tj ET
+BT /F1 10 Tf 0.310 0.360 0.400 rg 1 0 0 1 72.0 507.6 Tm (human exploration.) Tj ET
+BT /F2 10 Tf 0.080 0.440 0.500 rg 1 0 0 1 57.0 490.6 Tm (-) Tj ET
+BT /F1 10 Tf 0.310 0.360 0.400 rg 1 0 0 1 72.0 490.6 Tm (Repeatable workflow: modular inputs, documented CSV schema, charts, and export helpers make) Tj ET
+BT /F1 10 Tf 0.310 0.360 0.400 rg 1 0 0 1 72.0 476.6 Tm (analysis easier to reproduce.) Tj ET
+BT /F2 10 Tf 0.080 0.440 0.500 rg 1 0 0 1 57.0 459.6 Tm (-) Tj ET
+BT /F1 10 Tf 0.310 0.360 0.400 rg 1 0 0 1 72.0 459.6 Tm (Lower setup friction: the demonstration runs locally without paid APIs, credentials, or) Tj ET
+BT /F1 10 Tf 0.310 0.360 0.400 rg 1 0 0 1 72.0 445.6 Tm (external data requests.) Tj ET
+q 0.08 0.44 0.5 rg 52 414.61199999999974 3 21 re f Q
+BT /F2 15 Tf 0.080 0.180 0.280 rg 1 0 0 1 64.0 419.6 Tm (Evidence and current status) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 394.6 Tm (The midterm repository README reports 1,440 unique labeled BBC articles after removing 50) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 380.1 Tm (duplicates and a Linear SVM result of 96.9% held-out accuracy with 96.7% macro F1. These are) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 365.6 Tm (historical midterm metrics, not measured final-system results. The final workspace does not) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 351.2 Tm (include the BBC data or saved model. Its included 12-row dataset is synthetic and demonstrates the) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 336.7 Tm (UI only.) Tj ET
+q 0.92 0.96 0.97 rg 52 248.7 508 76.5 re f Q
+BT /F2 10 Tf 0.080 0.440 0.500 rg 1 0 0 1 64.0 308.2 Tm (Decision boundary) Tj ET
+BT /F1 9.5 Tf 0.310 0.360 0.400 rg 1 0 0 1 64.0 293.2 Tm (The system does not provide live news, fact-check claims, translate text, detect political bias,) Tj ET
+BT /F1 9.5 Tf 0.310 0.360 0.400 rg 1 0 0 1 64.0 279.7 Tm (or make publish decisions. Automated sentiment, summaries, topic labels, and entity hints can be) Tj ET
+BT /F1 9.5 Tf 0.310 0.360 0.400 rg 1 0 0 1 64.0 266.2 Tm (wrong or incomplete.) Tj ET
+q 0.08 0.44 0.5 rg 52 221.69199999999984 3 21 re f Q
+BT /F2 15 Tf 0.080 0.180 0.280 rg 1 0 0 1 64.0 226.7 Tm (Illustrative return-on-time scenario) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 201.7 Tm (No time study or customer pilot was conducted. The following is a sensitivity example, not a) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 187.2 Tm (measured ROI claim. If a team screens 500 articles per week and the workflow saves 2 minutes of) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 172.7 Tm (first-pass effort per article, that equals 1,000 minutes or 16.7 hours weekly. At an assumed) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 158.2 Tm (loaded labor cost of $35/hour, the modeled gross capacity value is about $583 per week, or $30,333) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 143.8 Tm (across 52 weeks. The scenario excludes software, integration, review, and maintenance costs.) Tj ET
+q 0.08 0.18 0.28 rg 52 98.27199999999979 508 27 re f Q
+BT /F2 8.8 Tf 1.000 1.000 1.000 rg 1 0 0 1 59.0 108.3 Tm (Assumption) Tj ET
+BT /F2 8.8 Tf 1.000 1.000 1.000 rg 1 0 0 1 214.0 108.3 Tm (Illustrative value) Tj ET
+BT /F2 8.8 Tf 1.000 1.000 1.000 rg 1 0 0 1 339.0 108.3 Tm (Calculation) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 59.0 85.3 Tm (Articles reviewed each week) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 214.0 85.3 Tm (500) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 339.0 85.3 Tm (Planning input) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 59.0 63.4 Tm (Minutes saved per article) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 214.0 63.4 Tm (2) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 339.0 63.4 Tm (Planning input, unmeasured) Tj ET
+q 0.92 0.96 0.97 rg 52 32.63199999999979 508 21.880000000000003 re f Q
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 59.0 41.5 Tm (Time returned each week) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 214.0 41.5 Tm (16.7 hours) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 339.0 41.5 Tm (500 x 2 / 60) Tj ET
+q 0.84 0.87 0.89 RG 0.6 w 52 43 m 560 43 l S Q
+BT /F1 8 Tf 0.39 0.44 0.48 rg 52 28 Td (Kameron Walters  |  ITAI 2373  |  Executive Summary Report) Tj ET
+BT /F1 8 Tf 0.39 0.44 0.48 rg 520 28 Td (2 / 3) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 4965 >>
+stream
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 59.0 717.0 Tm (Loaded labor cost) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 214.0 717.0 Tm (35 dollars/hour) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 339.0 717.0 Tm (Planning input) Tj ET
+q 0.92 0.96 0.97 rg 52 686.24 508 21.880000000000003 re f Q
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 59.0 695.1 Tm (Annual gross capacity value) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 214.0 695.1 Tm (30,333 dollars) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 339.0 695.1 Tm (16.7 x 35 x 52) Tj ET
+q 0.82 0.86 0.88 RG 0.6 w 52 686.24 m 560 686.24 l S Q
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 672.2 Tm (A pilot should measure baseline and assisted review time, error rates, reviewer corrections,) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 657.8 Tm (category coverage, and total operating cost. Do not count modeled capacity as cash savings unless) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 643.3 Tm (staffing or budget changes make it realizable.) Tj ET
+q 0.08 0.44 0.5 rg 52 610.7879999999999 3 21 re f Q
+BT /F2 15 Tf 0.080 0.180 0.280 rg 1 0 0 1 64.0 615.8 Tm (Competitive context) Tj ET
+q 0.08 0.18 0.28 rg 52 563.7879999999999 508 27 re f Q
+BT /F2 8.8 Tf 1.000 1.000 1.000 rg 1 0 0 1 59.0 573.8 Tm (Option) Tj ET
+BT /F2 8.8 Tf 1.000 1.000 1.000 rg 1 0 0 1 191.0 573.8 Tm (Strength) Tj ET
+BT /F2 8.8 Tf 1.000 1.000 1.000 rg 1 0 0 1 376.0 573.8 Tm (Trade-off) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 59.0 550.8 Tm (Manual review) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 191.0 550.8 Tm (Human context and editorial judgment) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 376.0 550.8 Tm (Slow to scale; findings may vary by) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 376.0 538.8 Tm (reviewer) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 59.0 517.0 Tm (Commercial media) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 59.0 505.0 Tm (monitoring) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 191.0 517.0 Tm (Potentially broad feeds and polished) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 191.0 505.0 Tm (search) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 376.0 517.0 Tm (Subscription cost; vendor coverage and) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 376.0 505.0 Tm (methods need evaluation) Tj ET
+q 0.92 0.96 0.97 rg 52 450.62799999999993 508 45.64 re f Q
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 59.0 483.3 Tm (NewsBot prototype) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 191.0 483.3 Tm (Modifiable, transparent educational) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 191.0 471.3 Tm (pipeline; offline demo) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 376.0 483.3 Tm (No live feeds, production service) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 376.0 471.3 Tm (levels, strong multilingual model, or) Tj ET
+BT /F1 9 Tf 0.310 0.360 0.400 rg 1 0 0 1 376.0 459.3 Tm (independent validation) Tj ET
+q 0.82 0.86 0.88 RG 0.6 w 52 450.62799999999993 m 560 450.62799999999993 l S Q
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 436.6 Tm (This is a qualitative comparison based on project scope, not a market study or product benchmark.) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 422.1 Tm (Vendor capabilities and pricing should be checked before procurement.) Tj ET
+q 0.08 0.44 0.5 rg 52 389.65999999999997 3 21 re f Q
+BT /F2 15 Tf 0.080 0.180 0.280 rg 1 0 0 1 64.0 394.7 Tm (Recommended next step) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 369.7 Tm (Run a small, privacy-reviewed pilot on a rights-cleared dataset. Connect the original midterm) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 355.2 Tm (model using the supplied adapter if its artifact and data terms allow reuse. Evaluate by category) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 340.7 Tm (and language, gather reviewer corrections, and then prioritize robust NER, calibrated confidence,) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 326.2 Tm (a real translation provider, source tracking, and access controls.) Tj ET
+q 0.08 0.44 0.5 rg 52 293.72400000000005 3 21 re f Q
+BT /F2 15 Tf 0.080 0.180 0.280 rg 1 0 0 1 64.0 298.7 Tm (Conclusion) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 273.7 Tm (NewsBot provides a credible portfolio demonstration of how classification, topic modeling,) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 259.2 Tm (sentiment, summaries, and conversational queries can work together. Its value is a clearer first) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 244.8 Tm (pass through text; trust still depends on representative data, measurable evaluation, and human) Tj ET
+BT /F1 10.2 Tf 0.310 0.360 0.400 rg 1 0 0 1 52.0 230.3 Tm (review.) Tj ET
+q 0.84 0.87 0.89 RG 0.6 w 52 43 m 560 43 l S Q
+BT /F1 8 Tf 0.39 0.44 0.48 rg 52 28 Td (Kameron Walters  |  ITAI 2373  |  Executive Summary Report) Tj ET
+BT /F1 8 Tf 0.39 0.44 0.48 rg 520 28 Td (3 / 3) Tj ET
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000153 00000 n 
+0000000250 00000 n 
+0000000352 00000 n 
+0000000457 00000 n 
+0000000603 00000 n 
+0000001713 00000 n 
+0000001859 00000 n 
+0000008120 00000 n 
+0000008268 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R /Info << /Title (Executive Summary Report) /Author (Kameron Walters) >> >>
+startxref
+13286
+%%EOF

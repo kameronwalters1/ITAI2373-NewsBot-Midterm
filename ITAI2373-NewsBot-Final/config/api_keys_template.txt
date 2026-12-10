@@ -1,0 +1,7 @@
+Optional integrations only. Never commit real credentials.
+
+For a future hosted translation provider, set variables in your local environment:
+NEWSBOT_TRANSLATION_PROVIDER=provider_name
+NEWSBOT_TRANSLATION_API_KEY=your_key_here
+
+The included offline application does not require an API key.
